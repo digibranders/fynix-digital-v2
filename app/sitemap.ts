@@ -15,6 +15,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/contact",
     "/terms",
     "/privacy",
+    "/leads-portal",
   ];
 
   // Standalone service pages that live outside the four-act catalogue.
@@ -28,7 +29,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     if (path === "") return 1.0;
     if (path === "/services") return 0.9;
     if (path === "/case-studies") return 0.8;
-    if (path === "/privacy" || path === "/terms") return 0.3;
+    if (path === "/privacy" || path === "/terms" || path === "/leads-portal") return 0.3;
     return 0.7;
   };
 
