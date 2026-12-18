@@ -37,8 +37,8 @@ const sections: Section[] = [
     id: "calendar",
     heading: "Why it asks for your calendar",
     body: [
-      "Connecting a Google or Microsoft calendar is optional. The portal asks only to read events, never to create, change or delete them.",
-      "It uses that access for two things. First, so meetings are not booked over times you are busy: the people booking see only that a time is busy, never the title, place or guests of an event. Second, to show you your own events beside the portal's calendar, read when you open the page and not stored.",
+      "Connecting a Google or Microsoft calendar is optional. The portal asks to read events and, if you allow it, to add the meetings you accept to your calendar. It changes only the events it added and never edits or deletes any other event.",
+      "It uses that access for three things. First, so meetings are not booked over times you are busy: the people booking see only that a time is busy, never the title, place or guests of an event. Second, to show you your own events beside the portal's calendar, read when you open the page and not stored. Third, when you accept a meeting in the portal, it is added to your calendar with its time, the company name and the join link, and moved or removed if the meeting changes. These events have no guests, so Google and Microsoft send no invitations.",
       "You can disconnect at any time from your profile page in the portal, which deletes the stored access and busy times. The privacy policy below sets out exactly what is stored and for how long.",
     ],
   },
