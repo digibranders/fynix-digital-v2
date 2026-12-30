@@ -24,8 +24,9 @@ Sentry.init({
   // spans a month, which 10% keeps us comfortably inside.
   tracesSampleRate: isDevelopment ? 1.0 : 0.1,
 
-  // Attach local variable values to stack frames for faster root-causing.
-  includeLocalVariables: true,
+  // Keep off: capture runs on every thrown error, including Next's notFound(),
+  // so each bot 404 cost the VPS 6 to 11 s and memory climbed to its limit.
+  includeLocalVariables: false,
 
   enableLogs: true,
 
